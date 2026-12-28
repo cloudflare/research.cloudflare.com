@@ -1,7 +1,6 @@
 ---
 title: Phil Schmieder
 position: Research Intern
-twitter:
 year: 2026
 avatar: phil-schmieder.jpg
 slug: phil-schmieder
