@@ -1,0 +1,6 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 140,
+  "sortPackageJson": false,
+  "ignorePatterns": ["dist/", ".astro/", ".wrangler/", "**/*.umd.js", "**/*.astro", "**/*.toml"]
+}

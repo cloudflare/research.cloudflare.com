@@ -1,5 +1,5 @@
 #!/bin/sh
-# Pre-commit hook: prettier format-check + UI-strings drift detection.
+# Pre-commit hook: oxfmt format-check + UI-strings drift detection.
 #
 # Wired up via `core.hooksPath = .githooks`, set by the root
 # package.json `prepare` script on `pnpm install`. Bypass any check
@@ -10,18 +10,17 @@ set -eu
 STAGED=$(git diff --cached --name-only --diff-filter=ACMR)
 
 # ---------------------------------------------------------------
-# Step 1: prettier --check on staged files
+# Step 1: oxfmt --check on staged files
 # ---------------------------------------------------------------
 # Bail early when nothing is staged so empty commits / merges don't
-# spend ~1s spinning up prettier. `-z` keeps NUL separators so paths
+# spend time starting oxfmt. `-z` keeps NUL separators so paths
 # with spaces or newlines survive the pipeline to `xargs -0`.
 if [ -n "$STAGED" ]; then
-  # `--ignore-unknown` skips files prettier can't parse.
+  # oxfmt skips files it can't parse, and
   # `--no-error-on-unmatched-pattern` keeps an all-ignored set passing.
   git diff --cached --name-only --diff-filter=ACMR -z \
-    | xargs -0 pnpm exec prettier \
+    | xargs -0 pnpm exec oxfmt \
         --check \
-        --ignore-unknown \
         --no-error-on-unmatched-pattern
 fi
 
