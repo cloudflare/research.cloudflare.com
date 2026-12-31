@@ -53,6 +53,7 @@ All commands are run from the root of the project:
 | `pnpm dev`            | Starts local dev server at `localhost:4321`                                                            |
 | `pnpm build`          | Build your production site to `./dist/`                                                                |
 | `pnpm preview`        | Preview your build locally, before deploying                                                           |
+| `pnpm check`          | Check formatting and lint, like CI. `pnpm check:fix` fixes what it can.                                |
 | `pnpm icons`          | Generate SVG sprite from icons in `/other/svg-icons`                                                   |
 | `pnpm ui`             | Add shadcn/ui components                                                                               |
 | `pnpm translate`      | Run the [PolyStella](./POLYSTELLA.md) content translation pipeline standalone (no Astro build).        |
