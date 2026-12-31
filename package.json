@@ -6,7 +6,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "deploy": "astro build && wrangler deploy",
+    "deploy": "vp run build && wrangler deploy",
     "astro": "astro",
     "icons": "lemon-lime-svgs",
     "ui": "NODE_TLS_REJECT_UNAUTHORIZED=0 pnpm dlx shadcn@latest add",
@@ -18,7 +18,7 @@
     "prepare": "vp config --no-agent || true",
     "translate": "polystella translate",
     "translate:dry": "polystella translate --dry-run",
-    "translate:build": "POLYSTELLA_TRANSLATE=1 pnpm build",
+    "translate:build": "POLYSTELLA_TRANSLATE=1 vp run build",
     "i18n:check": "polystella check-ui",
     "i18n:sync": "polystella sync-ui",
     "i18n:translate": "polystella translate-ui"
