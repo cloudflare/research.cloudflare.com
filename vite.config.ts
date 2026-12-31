@@ -17,8 +17,7 @@ export default defineConfig({
     env: cloudflare.env,
     // Vendored Unicorn Studio builds.
     ignorePatterns: [...cloudflare.ignorePatterns, "**/*.umd.js"],
-    // Content types come from `astro sync`, which CI does not run, so type errors are not reported here.
-    options: { typeAware: true, typeCheck: false },
+    options: { typeAware: true, typeCheck: true },
     rules: {
       // Style only.
       "eslint/curly": "off",

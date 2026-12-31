@@ -140,7 +140,7 @@ export function getInterestTagSlugs(sourceTags: string[], localizedTags: string[
 }
 
 export function getBlogTagSlugs(post: CollectionEntry<"blog">): string[] {
-  return (post.data.tags ?? []).map((tag) => normalizeTagSlug(tagReferenceId(tag))).filter(Boolean);
+  return (post.data.tags ?? []).map((tag: unknown) => normalizeTagSlug(tagReferenceId(tag))).filter(Boolean);
 }
 
 export function resolveTagLabel(slug: string, labelSources: TagLabelSourceMap, candidates: TagLabelCandidateMap, locale: string): string {
