@@ -1,7 +1,6 @@
 ---
 title: Philipp-Florens Lehwalder
 position: Research Intern
-twitter: 
 year: 2026
 avatar: philipp-lehwalder.jpg
 slug: philipp-lehwalder
